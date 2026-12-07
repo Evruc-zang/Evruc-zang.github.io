@@ -221,13 +221,15 @@ body.theme-luka .social-icons a:hover {
 }
 
 body.theme-luka .profile-photo {
-  margin: 30px 0 0;
+  width: 100%;
+  max-width: 260px;
+  margin: 30px auto 0;
   text-align: center;
 }
 
 body.theme-luka .profile-photo img {
   width: 100%;
-  max-width: 240px;
+  max-width: 260px;
   height: auto;
   display: block;
   margin: 0 auto;
