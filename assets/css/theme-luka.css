@@ -28,6 +28,8 @@ body.theme-luka *::after {
   --luka-social-bg: #ffffff;
   --luka-social-text: #8b7355;
   --luka-footer-border: rgba(194, 113, 79, 0.15);
+  --luka-logo-bg: #ffffff;
+  --luka-logo-border: rgba(61, 57, 41, 0.08);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -41,6 +43,8 @@ body.theme-luka *::after {
     --luka-social-bg: #22211e;
     --luka-social-text: #d1cec7;
     --luka-footer-border: rgba(226, 138, 103, 0.15);
+    --luka-logo-bg: #f0eee8;
+    --luka-logo-border: rgba(255, 255, 255, 0.16);
   }
 }
 
@@ -54,6 +58,8 @@ body.theme-luka *::after {
   --luka-social-bg: #22211e;
   --luka-social-text: #d1cec7;
   --luka-footer-border: rgba(226, 138, 103, 0.15);
+  --luka-logo-bg: #f0eee8;
+  --luka-logo-border: rgba(255, 255, 255, 0.16);
 }
 
 [data-theme="light"] {
@@ -66,6 +72,8 @@ body.theme-luka *::after {
   --luka-social-bg: #ffffff;
   --luka-social-text: #8b7355;
   --luka-footer-border: rgba(194, 113, 79, 0.15);
+  --luka-logo-bg: #ffffff;
+  --luka-logo-border: rgba(61, 57, 41, 0.08);
 }
 
 body.theme-luka {
@@ -349,11 +357,13 @@ body.theme-luka .institution-logo {
   width: 52px;
   height: 52px;
   flex-shrink: 0;
-  padding: 3px;
+  padding: 4px;
   box-sizing: border-box;
   object-fit: contain;
-  background-color: #fff;
+  background-color: var(--luka-logo-bg);
+  border: 1px solid var(--luka-logo-border);
   border-radius: 12px;
+  box-shadow: 0 2px 8px var(--luka-shadow);
 }
 
 body.theme-luka .experience-content {
