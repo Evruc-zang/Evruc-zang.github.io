@@ -392,6 +392,16 @@ body.theme-luka .institution-logo {
   flex-shrink: 0;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body.theme-luka .institution-logo--mono {
+    filter: invert(1);
+  }
+}
+
+[data-theme="dark"] body.theme-luka .institution-logo--mono {
+  filter: invert(1);
+}
+
 body.theme-luka .experience-content {
   flex: 1;
 }
